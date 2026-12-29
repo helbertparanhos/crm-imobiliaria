@@ -28,7 +28,7 @@ O objetivo do MVP é entregar um **CRM interno, simples e funcional**, usado pel
 
 | Papel | Quem é | O que enxerga | O que pode fazer |
 |---|---|---|---|
-| **Admin** | Dono do software (Strat) | Tudo, cross-conta | Configurar e alterar qualquer coisa, gerir contas/usuários/papéis, configs críticas |
+| **Admin** | Dono do software | Tudo, cross-conta | Configurar e alterar qualquer coisa, gerir contas/usuários/papéis, configs críticas |
 | **Gestor** | Dono da conta na imobiliária | **Todos** os leads/contatos/tarefas da sua organização | CRUD total no operacional; configura campos e etapas; gere usuários da própria conta (sem tocar em configs de Admin) |
 | **Corretor** | Captador/corretor | **Apenas** os leads/contatos/tarefas atribuídos a ele | CRUD no que é dele; não vê o funil dos outros; não mexe em config crítica |
 
