@@ -148,7 +148,7 @@ Toda policy usa esses helpers em vez de subconsultas soltas em `profiles`.
 | organizations | a própria org | a própria org | escrita: Admin (Gestor limitado) |
 
 ### 7.4 Papel Admin (dono do software)
-Admin é o operador do SaaS (Strat). Duas opções — decidir na Fase 3 e registrar como ADR:
+Admin é o operador do SaaS. Duas opções — decidir na Fase 3 e registrar como ADR:
 - **(A, recomendada para MVP)** Admin também tem `organization_id` e opera como super-gestor daquela conta; acesso cross-conta é feito por ferramenta protegida fora do app (Studio/Edge Function), não por RLS aberta.
 - **(B)** Um flag `is_platform_admin` no profile que, nas policies, libera cross-org. Mais poderoso e mais perigoso; só se realmente necessário. Se adotado, blindar muito bem.
 
